@@ -1,7 +1,7 @@
 This guide is a how-to install the development environment in Ubuntu 15.04.
 
 # 1. Setting the Virtual environment
-First of all, you need to install [virtualenv](https://virtualenv.pypa.io/en/latest/installation.html) [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/en/latest/install.html).
+First of all, you need to install [virtualenv](https://virtualenv.pypa.io/en/latest/installation.html) and [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/en/latest/install.html).
 
 Then, you need to create the virtual environment:
 
