@@ -18,7 +18,17 @@ Clone the repository:
 
 `pip install -r requirements.txt`
 
-# 4. Configuring the application
+# 4. Configuring Fabric for remote server deployment
+
+One of the requirements is [Fabric](http://www.fabfile.org/). This app allows to easily execute scripts in the local environment and in servers.
+
+To configure the remote server variables, you need to configure the Fabric secret variables file. First, you need to copy the template file:
+
+`cp project/fabric_secret.py.template project/fabric_secret.py`
+
+After this, replace the variables with your remote server configuration.
+
+# 5. Configuring the application
 
 There is a Fabric script located in the file **fabfile.py** that will change the necessary settings to run the application. The script does the following:
 
@@ -29,13 +39,13 @@ There is a Fabric script located in the file **fabfile.py** that will change the
 
 There are two different ways to run the script:
 
-## 4.1. Creating the database with no data at the beginning
+## 5.1. Creating the database with no data at the beginning
 
 By running this command, the database will be created and no fixtures will be loaded:
 
 `fab install`
 
-## 4.2. Creating the database with some fixtures loaded
+## 5.2. Creating the database with some fixtures loaded
 
 By running this command, the database will be created with some of the fixtures in the **fixtures** folder added:
 
