@@ -1,0 +1,30 @@
+#+TITLE: Teaching is Learning: Video Classes
+
+* DESCRIPTION
+
+** Short
+
+A dynamic website where
+- instructors publish assignments about the realization of pedagogical videos:
+  + pedagogical objectives (in the form of multi choice questions) of the assignment, and
+  + technical requirements (e.g. length, technique used, deadlines);
+- students publish the url of their pedagogical video published in YouTube;
+- students evaluate the pedagogical videos submitted by their peers.
+
+** Long
+
+The notion that one deepens one's understanding of a material when teaching it is common among instructors.  There are at least two aspects of the teaching experience which can deepen this understanding: first, preparing the teaching material is pushing to decompose one's knowledge into smaller fragments and to organize them, which has been shown to help with memorization. Second, reviewing and correcting answers from learners (especially the wrong ones) pushes to explore the same knowledge from distinct point of views.
+
+It is tempting to generalize this practice from the small population of instructors to the large population of learners: if 2nd year students who teach 1st year students deepen their own understanding while helping to relieve instructors from some of their most tedious tasks, this would be a win-win situation. The caveat, of course, is that generalizing from trusted instructors (who are assumed to be responsible in their teaching and to check their facts) to a general population of learners (who could teach with much more errors) comes with a high cost for controlling for the quality of the teaching: requesting an instructor to supervise each interaction between a teaching-learner and a learning-learner is more costly than the traditional setting where the instructor simply teaches the learners.
+
+Inspired by collaborative quality control techniques introduced by systems such as Re-Captcha, Calibrated Peer Review, Mechanical Turks and others, we propose a methodology ``Teaching is Learning'' where students are requested to (1) realize a pedagogical material aimed at younger students (as opposed to teaching those students directly), and to (2) themselves evaluate the pedagogical material produced by other students, according to some specific criteria chosen by the instructor, hidden in a set of other pedagogical material which evaluation have already been validated by instructors.  Such a methodology might have the additional advantage of developing a critical sense among students, a skill in higher demand than ever.
+
+This methodology was tested in two distinct pilots: from 2009 to 2015, engineering students from the University of Chile created short (5 to 7mns) pedagogical 3d animations, at the rate of 5 videos per semester; and in 2015, 12 year old Chilean students from the High-School "Blest Gana" realized pedagogical videos with their cell-phone and edited in a course of Informatics, at the rate of 3 videos per semester.
+
+We will test this methodology, and evaluate it more formally, at a larger scale during the year of 2016, both in Chile and in Brazil, with the following institutions: high-schools ``Instituto Nacional'' and ``Blest Gana'' from Chile, with up to 17 sections of 30 students each, and the high school section of the ``Federal University of ABC'' from Brazil, with up to 120 students in total; and the university level school of engineering from the university of Chile, with two section of 24 students each. We propose to submit in April 2016 our report on both the previous pilot versions and on the first semester of its implementation in 2016.
+
+
+
+* INSTALLATION 
+
+  1. [How to install development environment on Ubuntu 15.04][https://github.com/Videoclases/videoclases/wiki/How-to-install-development-environment-on-Ubuntu-15.04]
