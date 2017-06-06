@@ -1,0 +1,15 @@
+
+# Week [2017/05/29 to 2017/06/02]
+
+## New django module added.
+New module named quality_control added to create new views and urls of API. (easy to change later)
+
+## Creating model to apply quality control of videos.
+ * Model QualityControl: New set of QualityItem for list of homeworks. 
+ * Model QualityItem: Match between model of VideoClase and QualityScore. 
+ * Model QualityScore: Score to match for a evaluation in a specific criteria of evaluation.
+![Model Quality control](https://github.com/Videoclases/videoclases/blob/feature/video_control/wiki/20170605_model_api_quality.png)
+
+## Basic view to create, edit and delete models of quality control.
+First view based in django admin model.
+ 
