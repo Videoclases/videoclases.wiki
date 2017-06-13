@@ -1,3 +1,11 @@
+# Week [2017/06/05 to 2017/06/11]
+
+## Updating view student's evaluation of videoclase
+* Added url to get same response that before but using API.
+* Added count of number of evaluation done and minimal required.
+* Added security in url API.
+* Fixing problem that not updating video in some evaluations.
+<p style="page-break-before: always"></p>
 
 # Week [2017/05/29 to 2017/06/02]
 
@@ -12,4 +20,3 @@ New module named quality_control added to create new views and urls of API. (eas
 
 ## Basic view to create, edit and delete models of quality control.
 First view based in django admin model.
- 
