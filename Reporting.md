@@ -1,8 +1,20 @@
+# Week [2017/06/12 to 2017/06/18]
+
+## Adding filter videos 👍 , first version
+
+* Added random collaborative filter to API.
+* Moved site buho.dcc.uchile.cl to videoclases.teachingislearning.cl.
+* Updated website to new  version.
+* Added comments to students evaluations.
+* Updated and added test with new model of quality API.
+* Updated django version (1.8 to 1.11), not completed yet.
+<p style="page-break-before: always"></p>
+
 # Week [2017/06/05 to 2017/06/11]
 
 ## Updating view student's evaluation of videoclase
-* Added url to get same response that before but using API.
-* Added count of number of evaluation done and minimal required.
+* Added url to get same response than before but using API.
+* Added count of number of evaluations done and minimal required.
 * Added security in url API.
 * Fixing problem that not updating video in some evaluations.
 <p style="page-break-before: always"></p>
